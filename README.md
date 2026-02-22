@@ -43,7 +43,4 @@ MIT License
 ## 💡 Credits
 - Solscan API
 - Birdeye API
-  
-## 📬 Contact 
-For support, feature requests, or collaboration inquiries, contact us via Telegram:  
-**[@terter21002](https://t.me/terter21002)**
+
